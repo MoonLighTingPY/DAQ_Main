@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TC_Local") (type "KiCad") (uri "${KIPRJMOD}/TC_Local.kicad_sym") (options "") (descr "TC Remote: DS12991 LQFP32"))
+)

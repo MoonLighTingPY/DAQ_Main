@@ -1,0 +1,49 @@
+# Local workspace, snapshots and editor history
+_local/
+.history/
+history/
+*-backups/
+backups/
+backup/
+backup_*/
+*.bak
+*.bck
+*.old
+*~
+
+# KiCad user state, locks, autosaves and rescue copies
+*.kicad_prl
+*.lck
+*.lock
+_autosave-*
+_saved_*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.sch-bak
+*.brd-bak
+fp-info-cache
+*.kicad_pcb.~*~
+
+# Generated production exports and verification reports
+Fabrication Files/
+*.gbrjob
+*.drl
+*.pos
+*.rpt
+*.erc
+*.drc
+
+# Local editor settings, OS metadata and temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.swp
+*.log
+__pycache__/
+node_modules/
+.venv/

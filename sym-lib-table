@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "daq_lib") (type "KiCad") (uri "${KIPRJMOD}/lib/") (options "") (descr "Project symbols (DAQ Main Board)"))
+)
