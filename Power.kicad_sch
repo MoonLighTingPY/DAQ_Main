@@ -2210,6 +2210,17 @@
 					)
 				)
 			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "LED_0_1"
 				(polyline
 					(pts
@@ -5443,17 +5454,24 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Protection:USBLC6-2SC6"
-			(pin_names
-				(hide yes)
-			)
+		(symbol "daq_lib:TPD2E2U06QDBZRQ1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0.635 5.715 0)
+				(at -3.81 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPD2E2U06QDBZRQ1"
+				(at 0.508 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5463,32 +5481,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "USBLC6-2SC6"
-				(at 0.635 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-				(at 1.27 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-				(at 1.27 -8.255 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+				(at -20.32 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -5496,10 +5490,20 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd2e2u06-q1.pdf"
+				(at -5.08 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dual-channel USB 2.0 ESD protection, DBZ (SOT-23-3)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5510,7 +5514,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "usb ethernet video"
+			(property "ki_keywords" "TVS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5521,7 +5525,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "ki_fp_filters" "SOT?23?3"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5532,237 +5536,10 @@
 					)
 				)
 			)
-			(symbol "USBLC6-2SC6_0_0"
-				(circle
-					(center -1.524 0)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -0.508 2.032)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -0.508 -4.572)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0.508 2.032)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0.508 -4.572)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.524 -2.54)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "USBLC6-2SC6_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 0.508) (xy -1.016 0.508) (xy -1.524 1.524) (xy -2.032 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -3.048) (xy -1.016 -3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 1.524) (xy -2.032 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -4.064) (xy -2.032 -4.064) (xy -1.524 -3.048) (xy -1.016 -4.064)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -1.143) (xy -0.508 -0.762) (xy 0.508 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy -0.508 2.032) (xy 0.508 2.032) (xy 0 1.524) (xy 0 -4.064) (xy -0.508 -4.572) (xy 0.508 -4.572)
-						(xy 0 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 -1.778) (xy -0.508 -1.778) (xy 0 -0.762) (xy 0.508 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 1.524) (xy 2.032 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 -3.048) (xy 2.032 -3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 0.508) (xy 1.016 0.508) (xy 1.524 1.524) (xy 2.032 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -4.064) (xy 1.016 -4.064) (xy 1.524 -3.048) (xy 2.032 -4.064)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "USBLC6-2SC6_1_1"
+			(symbol "TPD2E2U06QDBZRQ1_0_1"
 				(rectangle
-					(start -2.54 2.794)
-					(end 2.54 -5.334)
+					(start -5.08 5.08)
+					(end 2.54 -5.08)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -5771,9 +5548,43 @@
 						(type background)
 					)
 				)
+				(rectangle
+					(start -3.556 4.318)
+					(end 0 -4.318)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(polyline
 					(pts
-						(xy -0.508 2.032) (xy -1.524 2.032) (xy -1.524 -4.572) (xy -0.508 -4.572)
+						(xy -3.556 3.81) (xy -4.064 3.048) (xy -3.048 3.048) (xy -3.556 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.556 2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.556 2.54) (xy -5.08 2.54)
 					)
 					(stroke
 						(width 0)
@@ -5785,7 +5596,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.508 -4.572) (xy 1.524 -4.572) (xy 1.524 2.032) (xy 0.508 2.032)
+						(xy -3.556 2.032) (xy -4.064 1.27) (xy -3.048 1.27) (xy -3.556 2.032)
 					)
 					(stroke
 						(width 0)
@@ -5795,10 +5606,188 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy -3.048 3.81) (xy -4.064 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.048 2.032) (xy -4.064 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.54 -2.032) (xy -1.524 -2.032) (xy -2.032 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -2.54) (xy -5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -3.048) (xy -2.54 -3.81) (xy -1.524 -3.81) (xy -2.032 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -4.318) (xy -2.032 4.318)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -1.27) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -3.048) (xy -2.54 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.016) (xy 1.016 -1.016) (xy -1.016 -1.016) (xy 0 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.318) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -4.318)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy -1.016 1.016) (xy -1.016 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TPD2E2U06QDBZRQ1_1_1"
 				(pin passive line
-					(at -5.08 0 0)
+					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "I/O1"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5814,9 +5803,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -7.62 90)
+					(at -7.62 -2.54 0)
 					(length 2.54)
-					(name "GND"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5832,9 +5821,9 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at 0 -7.62 90)
 					(length 2.54)
-					(name "I/O2"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5842,60 +5831,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "I/O2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "I/O1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9456,10 +9391,7 @@
 		(at 111.76 247.65)
 		(uuid "31de8b78-8ce8-4e8e-a4df-3493c4c6de6a")
 	)
-	(no_connect
-		(at 67.31 153.67)
-		(uuid "4ff12cb0-dbc4-49cb-acdb-143c7b85867f")
-	)
+	
 	(no_connect
 		(at 406.4 49.53)
 		(uuid "54b1a538-dfee-4a3f-8efa-4b62050f7bfc")
@@ -11192,16 +11124,7 @@
 		)
 		(uuid "85b5699b-571f-46a1-b97c-08cae1ebd193")
 	)
-	(wire
-		(pts
-			(xy 72.39 158.75) (xy 74.93 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85edaae9-7ae7-4959-8233-390bc584a049")
-	)
+	
 	(wire
 		(pts
 			(xy 30.48 31.75) (xy 30.48 30.48)
@@ -11352,16 +11275,7 @@
 		)
 		(uuid "90cb4412-30c6-4546-9afb-945354bc16b0")
 	)
-	(wire
-		(pts
-			(xy 72.39 161.29) (xy 74.93 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9352d5b6-35cd-4372-b489-09e8c4c05dcd")
-	)
+	
 	(wire
 		(pts
 			(xy 417.83 21.59) (xy 425.45 21.59)
@@ -12142,16 +12056,11 @@
 		)
 		(uuid "c5941ed5-4c71-43b5-8b92-8a759bbeba88")
 	)
-	(wire
-		(pts
-			(xy 58.42 158.75) (xy 62.23 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c63b84a0-6d20-4f8d-bdb8-c00763732640")
-	)
+	(wire (pts (xy 58.42 158.75) (xy 68.58 158.75)) (stroke (width 0) (type default)) (uuid "a9a11815-bb9d-487a-b2c7-8f78189ccb1f"))
+	(wire (pts (xy 68.58 158.75) (xy 74.93 158.75)) (stroke (width 0) (type default)) (uuid "cd4805d2-7bc1-4eb0-954c-eeed8777ae82"))
+	(wire (pts (xy 68.58 158.75) (xy 68.58 167.64)) (stroke (width 0) (type default)) (uuid "450ee4ef-dc86-4d92-8d35-23471786b9ee"))
+	(wire (pts (xy 68.58 167.64) (xy 72.39 167.64)) (stroke (width 0) (type default)) (uuid "4ab3b621-dad0-4d78-9050-fd523b2e5077"))
+	(junction (at 68.58 158.75) (diameter 0) (color 0 0 0 0) (uuid "086a70b7-f676-4a96-855b-19fb057172d0"))
 	(wire
 		(pts
 			(xy 96.52 55.88) (xy 93.98 55.88)
@@ -12342,16 +12251,11 @@
 		)
 		(uuid "d1e69fd0-5a74-4cd6-94f1-5663518bb295")
 	)
-	(wire
-		(pts
-			(xy 58.42 161.29) (xy 62.23 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1f6bbb2-3493-491f-b3a4-0b29ff688edf")
-	)
+	(wire (pts (xy 58.42 161.29) (xy 63.5 161.29)) (stroke (width 0) (type default)) (uuid "44c6405c-7dcc-433f-9a06-887fc3d77ab7"))
+	(wire (pts (xy 63.5 161.29) (xy 74.93 161.29)) (stroke (width 0) (type default)) (uuid "f2c4534c-f70e-4694-9241-1f0c025d0719"))
+	(wire (pts (xy 63.5 161.29) (xy 63.5 172.72)) (stroke (width 0) (type default)) (uuid "d1dd59b9-2fb1-456f-9246-83d73dc5ca0f"))
+	(wire (pts (xy 63.5 172.72) (xy 72.39 172.72)) (stroke (width 0) (type default)) (uuid "37cb2af7-517d-40cf-b535-eb59d7690603"))
+	(junction (at 63.5 161.29) (diameter 0) (color 0 0 0 0) (uuid "ba45e478-dbcf-4b48-9a2c-4979cb3f6053"))
 	(wire
 		(pts
 			(xy 128.27 152.4) (xy 135.89 152.4)
@@ -24588,8 +24492,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 67.31 158.75 0)
+		(lib_id "daq_lib:TPD2E2U06QDBZRQ1")
+		(at 80.01 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24599,7 +24503,7 @@
 		(dnp no)
 		(uuid "810eaeb4-1d1b-4809-89ee-9fba3e754d3e")
 		(property "Reference" "U101"
-			(at 69.342 154.432 0)
+			(at 82.55 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24609,7 +24513,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USBLC6-2SC6"
+		(property "Value" "TPD2E2U06QDBZRQ1"
 			(at 68.9611 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -24621,7 +24525,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
 			(at 68.58 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -24634,7 +24538,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd2e2u06-q1.pdf"
 			(at 68.58 167.005 0)
 			(hide yes)
 			(show_name no)
@@ -24646,7 +24550,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+		(property "Description" "Dual-channel USB 2.0 ESD protection, DBZ (SOT-23-3)"
 			(at 67.31 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -24657,7 +24561,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ST"
+		(property "Manufacturer" "Texas Instruments"
 			(at 68.58 167.005 0)
 			(hide yes)
 			(show_name no)
@@ -24669,7 +24573,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C7519"
+		(property "LCSC" "C488151"
 			(at 68.58 167.005 0)
 			(hide yes)
 			(show_name no)
@@ -24714,7 +24618,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "USBLC6-2SC6"
+		(property "PartNumber" "TPD2E2U06QDBZRQ1"
 			(at 67.31 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -24725,22 +24629,16 @@
 				)
 			)
 		)
-		(pin "6"
-			(uuid "57a0f4a1-7580-4459-b9bd-f3d2fb1dec9f")
-		)
+		
 		(pin "1"
 			(uuid "42dfda35-43e0-4027-b016-7f4a10c2e3a8")
 		)
-		(pin "2"
+		(pin "3"
 			(uuid "7888569a-2dae-4e41-970c-33f0f7f9d382")
 		)
-		(pin "5"
-			(uuid "448835e8-d402-4d44-b2d3-884020216236")
-		)
-		(pin "4"
-			(uuid "69d2ccc2-d5bc-41ac-a379-194064f6c64e")
-		)
-		(pin "3"
+		
+		
+		(pin "2"
 			(uuid "f1196ef5-a58a-4a4d-9cb5-35e891bd5b61")
 		)
 		(instances
@@ -27652,7 +27550,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "daq_lib:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal-DAQ"
 			(at 46.99 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -30676,7 +30574,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 67.31 166.37 0)
+		(at 80.01 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30686,7 +30584,7 @@
 		(dnp no)
 		(uuid "ae8234cb-b164-4760-90d5-9dc450b5cc35")
 		(property "Reference" "#PWR0106"
-			(at 67.31 172.72 0)
+			(at 80.01 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30697,7 +30595,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.31 170.18 0)
+			(at 80.01 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30707,7 +30605,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 166.37 0)
+			(at 80.01 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30718,7 +30616,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 166.37 0)
+			(at 80.01 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30729,7 +30627,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 67.31 166.37 0)
+			(at 80.01 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

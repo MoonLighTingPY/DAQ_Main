@@ -11265,12 +11265,12 @@
 		(uuid "0a563e4a-f5cc-4d96-987b-123bfe74d748")
 	)
 	(label "TC_TX"
-		(at 189.23 33.02 0)
+		(at 200.66 33.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "0e5a0e1b-9bf6-4c08-8202-6740335802f7")
 	)
@@ -11475,12 +11475,12 @@
 		(uuid "55250029-3401-4d92-af82-3d301ad27daf")
 	)
 	(label "TC_RX"
-		(at 189.23 35.56 0)
+		(at 200.66 35.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "55b5f497-8eb6-4fa8-aa93-f123bdf1e528")
 	)
@@ -11685,12 +11685,12 @@
 		(uuid "9cc14f29-d2f2-4569-9edc-74619f4584e7")
 	)
 	(label "BOOT"
-		(at 189.23 40.64 0)
+		(at 200.66 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "9e3ae085-cd49-4293-9a43-fd6b361ace76")
 	)
@@ -11795,12 +11795,12 @@
 		(uuid "cf99ae10-7365-4e2c-af0f-66357239daaf")
 	)
 	(label "CHIP_PU"
-		(at 189.23 38.1 0)
+		(at 200.66 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "d51a2264-a2ed-49f5-8bd8-0af1fb34f0bb")
 	)
@@ -22301,7 +22301,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
+		(property "Footprint" "daq_lib:ESP32-S3-WROOM-1-DAQ"
 			(at 69.85 110.49 0)
 			(hide yes)
 			(show_name no)

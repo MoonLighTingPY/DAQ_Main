@@ -27,6 +27,8 @@ fp-info-cache
 
 # Generated production exports and verification reports
 Fabrication Files/
+**/Fabrication Outputs/**/*.rar
+**/Fabrication Outputs/**/*.zip
 *.gbrjob
 *.drl
 *.pos
