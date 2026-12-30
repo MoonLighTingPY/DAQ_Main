@@ -4801,6 +4801,12 @@
 		(uuid "4c0a8ac6-265d-4d24-86d0-4c6d33b0d558")
 	)
 	(junction
+		(at 25.4 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e3476e1-a9d9-436f-9cf8-c0cb26040129")
+	)
+	(junction
 		(at 494.03 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7235,6 +7241,16 @@
 			(type default)
 		)
 		(uuid "9033762a-edad-4188-ba35-c16bf94e6839")
+	)
+	(wire
+		(pts
+			(xy 25.4 132.08) (xy 25.4 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90717016-86fb-42f1-bbaf-d799098221ec")
 	)
 	(wire
 		(pts
@@ -9954,6 +9970,83 @@
 			(project "TC_Remote"
 				(path "/9c4e2f1a-7b3d-4e5f-8a6b-1c2d3e4f5a6b"
 					(reference "#PWR0053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 25.4 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "04efb24c-78fe-450f-957f-8bd753cc9f9d")
+		(property "Reference" "#PWR017"
+			(at 25.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 25.4 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 25.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6f317e1-fb46-49e2-835c-b1f763b154a2")
+		)
+		(instances
+			(project "TC_Remote"
+				(path "/9c4e2f1a-7b3d-4e5f-8a6b-1c2d3e4f5a6b"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -28909,6 +29002,120 @@
 			(project "TC_Remote"
 				(path "/9c4e2f1a-7b3d-4e5f-8a6b-1c2d3e4f5a6b"
 					(reference "#PWR0055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 25.4 129.54 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f8c1d400-81f2-4f1d-bba6-9e4b26d38a19")
+		(property "Reference" "R29"
+			(at 27.462 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 27.462 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 25.4 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 25.4 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 25.4 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "VISHAY"
+			(at 25.4 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C71617"
+			(at 25.4 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "CRCW040210K0FKED"
+			(at 25.4 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc0c51c1-56ed-40dd-acd2-879d2ad992a1")
+		)
+		(pin "2"
+			(uuid "49e7c2f5-e20e-47d9-8be1-48555ec08adb")
+		)
+		(instances
+			(project "TC_Remote"
+				(path "/9c4e2f1a-7b3d-4e5f-8a6b-1c2d3e4f5a6b"
+					(reference "R29")
 					(unit 1)
 				)
 			)
